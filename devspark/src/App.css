@@ -131,7 +131,18 @@ nav a:hover {
 .skill-card:hover h2 {
   color: #38bdf8;
 }
-
+.welcome-message {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 18px;
+  color: #475569;
+}
+.login-message {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 18px;
+  color: #475569;
+}
 /* Mobile Responsive */
 
 @media (max-width: 768px) {

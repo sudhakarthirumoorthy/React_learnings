@@ -3,6 +3,7 @@ import Hero from "./components/Hero";
 import heroImage from "./assets/hero.png";
 import "./App.css";
 import Skills from "./components/Skills";
+import Login from "./pages/Login";
 
 function App() {
   return (
@@ -19,6 +20,7 @@ function App() {
         image={heroImage}
       />
       <Skills />
+      <Login />
     </>
   );
 }
