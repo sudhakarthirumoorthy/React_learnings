@@ -128,6 +128,7 @@ nav a:hover {
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
 }
 
+   
 .skill-card:hover h2 {
   color: #38bdf8;
 }
@@ -138,7 +139,7 @@ nav a:hover {
   color: #475569;
 }
 .login-message {
-  text-align: center;
+  text-align: center;  
   margin-top: 20px;
   font-size: 18px;
   color: #475569;

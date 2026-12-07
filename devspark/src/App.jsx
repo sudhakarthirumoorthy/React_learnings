@@ -4,6 +4,7 @@ import heroImage from "./assets/hero.png";
 import "./App.css";
 import Skills from "./components/Skills";
 import Login from "./pages/Login";
+import StudentForm from "./components/StudentForm";
 
 function App() {
   return (
@@ -18,9 +19,11 @@ function App() {
         description="Learn web development, programming and artificial intelligence with DevSpark."
         buttonText="Get Started"
         image={heroImage}
-      />
+      />  
       <Skills />
       <Login />
+      <StudentForm />
+      
     </>
   );
 }
