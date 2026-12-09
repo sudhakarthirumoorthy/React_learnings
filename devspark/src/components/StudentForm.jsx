@@ -1,21 +1,57 @@
 import { useState } from "react";
 
 function StudentForm() {
+  const [inputs, setInputs] = useState({
+    firstname: "",
+    lastname: ""
+  });
 
-  const [name, setName] = useState("");
+  const handleChange = (e) => {
+    const name = e.target.name;
+    const value = e.target.value;
+
+    setInputs(values => ({
+      ...values,
+      [name]: value
+    }));
+  };
+
+  const handleSubmit = (e) => {
+    e.preventDefault();  
+
+    alert("Form submitted successfully!");
+  };
 
   return (
-    <>
-      <h2>Student Form</h2>
+    <form onSubmit={handleSubmit}>
 
+      <label>First Name:</label>
       <input
         type="text"
-        value={name}
-        onChange={(e) => setName(e.target.value)}
+        name="firstname"
+        value={inputs.firstname}
+        onChange={handleChange}
+        placeholder="Enter first name"
+        required
       />
 
-      <h3>Hello {name}</h3>
-    </>
+      <br /><br />
+
+      <label>Last Name:</label>
+      <input
+        type="text"
+        name="lastname"
+        value={inputs.lastname}
+        onChange={handleChange}
+        placeholder="Enter last name"
+        required
+      />
+
+      <br /><br />
+
+      <button type="submit">Submit</button>
+
+    </form>
   );
 }
 
