@@ -17,7 +17,7 @@ function StudentForm() {
   };
 
   const handleSubmit = (e) => {
-    e.preventDefault();  
+    e.preventDefault();
 
     alert("Form submitted successfully!");
   };
